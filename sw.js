@@ -2,6 +2,8 @@
    La page s'ouvre toujours depuis la copie de l'appareil, donc tout de suite. À l'ouverture et à chaque retour sur l'appli, elle demande
    ici si une version plus récente est en ligne : si oui, on la range et la page passe dessus, sans qu'il faille relancer l'appli.
    La comparaison porte sur le texte entier de la page : déposer index.html suffit, il n'y a pas de numéro à tenir à jour. */
+/* Icônes ou manifeste changés : augmenter ce nombre, et celui qui suit « ?v= » dans verrou.html, page-tournoi.html et le manifeste.
+   Ce fichier change alors, et les appareils déjà équipés reprennent tous les autres. Version 2 : logo du TMF. */
 const COPIE = 'carnet-futsal', PAGE = './';
 const FICHIERS = [PAGE, 'tournoi.html', 'manifest.webmanifest', 'icone-192.png', 'icone-512.png', 'icone-180.png'];
 const bonne = r => r && r.ok && !r.redirected && r.type === 'basic';
